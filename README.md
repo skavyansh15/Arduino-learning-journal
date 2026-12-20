@@ -12,16 +12,6 @@ Embedded systems is a field I want to understand properly, not just skim. Writin
 
 I do not have a physical Arduino board yet, so everything here is built and simulated in Tinkercad Circuits. It lets me wire components, write code, and watch the result without worrying about burning out a part. When I get a real board, I plan to rebuild these projects on hardware and note down what behaves differently in real life.
 
-## Projects
-
-| # | Project | What it does | Concepts practiced |
-|---|---------|--------------|--------------------|
-| 01 | [LED Blink](01-led-blink) | Turns an LED on and off at a fixed interval | Digital output, `delay()`, basic sketch structure |
-| 02 | [Photoresistor (LDR)](02-photoresistor-ldr) | Reads the surrounding light level | Analog input, voltage divider, Serial Monitor |
-| 03 | [Buzzer](03-buzzer) | Produces sound from a piezo buzzer | `tone()`, digital pins, timing |
-
-I will add new rows to this table as I finish more projects.
-
 ## How each project folder is organized
 
 Every project follows the same layout so it is easy to browse:
